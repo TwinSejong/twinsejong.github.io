@@ -26,11 +26,15 @@
 
 오른쪽 위에는 **오늘의 세종 · 날씨 · 조작법 · 설정 · 언어**가 있습니다. 왼쪽 **도시 정보 → 정보**에서 현재 장면, 공공데이터, 건축물과 출처를 확인하세요. 카메라 옆 네모 버튼으로 메뉴를 숨기고 **Esc** 또는 화면의 닫기 버튼으로 돌아올 수 있습니다.
 
-첫 화면은 2029년 완공을 가정한 [대통령 세종집무실](https://twinsejong.github.io/#vision)입니다. 왼쪽 위 로고나 지도 오른쪽 아래 ⓘ를 누르면 제작자 서명과 지도 출처가 나타납니다. **이용 조건**에서 자료별 라이선스를 확인할 수 있습니다. 닫으면 보던 장소가 유지되고, 아래의 **첫 화면**을 누르면 대통령 세종집무실로 돌아옵니다. [세종호수공원 전경](https://twinsejong.github.io/#lake/cam3)과 [국회세종의사당](https://twinsejong.github.io/#vision/cam2)은 **장소 찾기**에서 선택할 수 있습니다.
+첫 화면은 [이응다리 야경](https://twinsejong.github.io/#bridge/night)입니다. 10초 동안 다리를 따라 이동하며, **오프닝 건너뛰기**를 누르면 바로 둘러볼 수 있습니다. 첫 방문에는 다섯 단계로 조작법을 안내합니다. **설정 → 튜토리얼 다시 보기**에서 다시 열 수 있습니다.
 
-**멀리 보기**를 누르면 [세종 전경](https://twinsejong.github.io/#city/all/day/y2026)이 열립니다. **읍·면·동 선택**에서 [동지역](https://twinsejong.github.io/#city), [조치원읍](https://twinsejong.github.io/#city/jochiwon), [부강면](https://twinsejong.github.io/#city/bugang) 등 9개 면을 오갈 수 있습니다. [어울링](https://twinsejong.github.io/#city/all/bike/y2026), [공영주차장](https://twinsejong.github.io/#city/all/parking/y2026), [동네 산책](https://twinsejong.github.io/#city/all/walk/y2026) 중 하나를 고른 뒤 원을 누르거나 목록에서 지점을 선택하세요. 숫자가 적힌 원을 누르면 모인 지점을 확대합니다. 산책은 **산책 출발지로 설정**을 누른 뒤 걷기를 시작하세요. 버스는 **도시 정보 → 버스 노선**에서 선택합니다. 지역에 따라 제공하는 정보와 건물의 묘사 수준이 다릅니다.
+왼쪽 위 로고나 지도 오른쪽 아래 ⓘ를 누르면 제작자 서명과 지도 출처가 나타납니다. **이용 조건**에서 자료별 라이선스를 확인할 수 있습니다. 창을 닫으면 보던 장소가 유지되고, **첫 화면**을 누르면 이응다리로 돌아옵니다. [대통령 세종집무실](https://twinsejong.github.io/#vision)은 2029년 완공을 가정한 장면입니다. [세종호수공원 전경](https://twinsejong.github.io/#lake/cam3)과 [국회세종의사당](https://twinsejong.github.io/#vision/cam2)도 바로 열 수 있습니다.
 
-[세종고속시외버스터미널](https://twinsejong.github.io/#buildings/terminal/cam2/day/2026)에서 승차홈과 정문, 정류장을 둘러보세요. [601번](https://twinsejong.github.io/#brt/601/y2026)과 [991번](https://twinsejong.github.io/#brt/991/y2026)은 지도 안에서 양방향 모의 운행을 제공합니다.
+공개 사이트에서는 시민 제보를 접수하지 않습니다. 사진과 글을 제출하는 기능은 로컬 시연판에서만 작동합니다.
+
+**멀리 보기**를 누르면 [세종 전경](https://twinsejong.github.io/#city/all/day/y2026)이 열립니다. **읍·면·동 선택**에서 [동지역](https://twinsejong.github.io/#city), [조치원읍](https://twinsejong.github.io/#city/jochiwon), [부강면](https://twinsejong.github.io/#city/bugang) 등 9개 면을 오갈 수 있습니다. [어울링](https://twinsejong.github.io/#city/all/bike/y2026), [공영주차장](https://twinsejong.github.io/#city/all/parking/y2026), [동네 산책](https://twinsejong.github.io/#city/all/walk/y2026) 중 하나를 고른 뒤 원을 누르거나 목록에서 지점을 선택하세요. 숫자가 적힌 원을 누르면 모인 지점을 확대합니다. 산책은 **산책 출발지로 설정**을 누른 뒤 걷기를 시작하세요. 버스는 **도시 정보 → 버스 노선**에서 선택합니다. [소정면 전경](https://twinsejong.github.io/#city/sojeong)에서 **교통수단**을 누르면 [자동차로 출발](https://twinsejong.github.io/#travel/car/sojeong/day/y2026)할 수 있습니다. 지역에 따라 제공하는 정보와 건물의 묘사 수준이 다릅니다.
+
+[세종고속시외버스터미널](https://twinsejong.github.io/#buildings/terminal/cam2/day/2026)에서 승차홈과 정문, 정류장을 둘러보세요. [601번](https://twinsejong.github.io/#brt/601/y2026)은 새나루마을9,10단지와 조치원버스터미널 사이를 운행합니다. [991번](https://twinsejong.github.io/#brt/991/y2026)은 국책연구단지 북측에서 소정면 대곡리까지 시 경계를 벗어나는 두 구간을 빼고 세 구간으로 나눠 표시합니다. 두 노선 모두 2026년부터 양방향 모의 운행을 제공합니다.
 
 화면 오른쪽 위 설정 왼쪽의 **🇰🇷 한국어**를 누르면 한국어, English, 日本語, 简体中文, Tiếng Việt, తెలుగు 중 하나를 선택할 수 있습니다. 현재 선택한 언어와 국기가 버튼에 표시됩니다. 설정에서도 언어를 바꿀 수 있으며 위치와 연도는 그대로 유지됩니다. 언어 선택은 이 브라우저에 저장됩니다. 주요 장소와 학교는 각 언어로 검색할 수 있습니다. 주소, 원자료와 일부 상세 설명은 한국어로 표시됩니다.
 
@@ -42,16 +46,18 @@
 - **교통수단 → 버스 → 2층 시티투어**에서 [야경투어](https://twinsejong.github.io/#citytour/night)나 [행복투어 B](https://twinsejong.github.io/#citytour/happy-b)를 고르고 **투어 시작**을 누르세요. 주행 중에는 **따라가기**, **2층 앞자리**, **전체 경로**로 시점을 바꿀 수 있습니다. 2026년 운영사 안내와 공개 도로망으로 구성한 모의 주행으로, 실제 운행 경로와 다를 수 있습니다.
 - [미래 사업](https://twinsejong.github.io/#future/y2031)과 [교통 분석 → 미래 비교](https://twinsejong.github.io/#traffic/sim/y2031)에서는 하단 왼쪽 막대로 2026~2033년을 선택하세요. 오른쪽 시간 막대를 움직이면 시간대별 추가 통행 추정치가 바뀝니다. 교차로 조사와 유동인구는 각 자료의 조사 시점을 따릅니다.
 - [세종성프란치스코성당](https://twinsejong.github.io/#buildings/parish-francis)을 비롯한 성당 5곳과 [싱싱장터 도담점](https://twinsejong.github.io/#buildings/singsing-dodam) 등 싱싱장터 4곳, [마켓세종](https://twinsejong.github.io/#buildings/market-sejong)을 장소 찾기에서 검색해 보세요.
-- **장소 찾기 → 동네 시설**에서 학교, 행정복지센터, 마트, 경찰·소방 청사와 BRT 승강장을 검색하세요. [건축물 목록](https://twinsejong.github.io/#sources/buildings)에서 장소별 자료와 구현 수준을 비교할 수 있습니다. 조치원역과 세종문화예술회관 등은 주변 도로와 함께 표시합니다.
+- **장소 찾기 → 동네 시설**에서 학교 105곳과 행정복지센터, 마트, 경찰·소방 청사와 BRT 승강장을 검색하세요. [건축물 목록](https://twinsejong.github.io/#sources/buildings)에서 238건의 자료와 구현 수준을 비교할 수 있습니다. 조치원역과 세종문화예술회관 등은 주변 도로와 함께 표시합니다.
 - [해밀한빛공원 대운동장](https://twinsejong.github.io/#buildings/haemil-field)과 [해밀고 증축 예상 전경](https://twinsejong.github.io/#spot/해밀고등학교/cam0/day/2027)을 둘러보세요. 2026년 공사 모습은 예시이며 2027년부터는 완공을 가정했습니다.
-- **연도 막대**로 2007~2035년을 비교하세요. [2014년 성남중학교](https://twinsejong.github.io/#spot/어진중학교/cam5/2014)에서 2015년으로 이동하면 간판이 바뀝니다. 현 교사의 사용승인연도는 75개교에 적용했고 4개교는 이전·개명·개교 이력을 대조했습니다. 나머지 71곳의 과거 교명과 운영일은 추가 검증이 필요합니다.
+- **연도 막대**로 2007~2035년을 비교하세요. [2014년 성남중학교](https://twinsejong.github.io/#spot/어진중학교/cam5/2014)에서 2015년으로 이동하면 간판이 바뀝니다. 동지역 75개교에 현 교사의 사용승인연도를 적용했고 이 중 4개교는 이전·개명·개교 이력을 대조했습니다. 나머지 71곳과 읍·면 학교 30곳의 과거 교명과 운영일은 추가 검증이 필요합니다.
 - [수루배지하차도](https://twinsejong.github.io/#brt/B0/passage)에서 BRT 차로와 일반차로의 경계를 살펴보세요. 공개 신호 주기 21곳과 도로 형태를 바탕으로 가정한 96곳을 모의 주행에 사용합니다. 포장, 차로 폭, 보도, 경사로와 교차로의 실제 점등 시각 등은 일부 추정입니다.
+- [아파트](https://twinsejong.github.io/#homes)에서 246개 단지 2,017개 동의 층수와 세대 정보를 살펴보세요. 223개 단지 1,950개 동은 건축물대장 높이도 볼 수 있습니다. 위치를 확인하지 못한 70개 단지는 목록에서만 안내합니다.
 - [공공데이터 활용 이력](https://twinsejong.github.io/#sources/list)에서 자료별 적용 범위와 한계를 확인할 수 있습니다. 세종시 건물 윤곽 1,807개에 건축물대장 높이를 연결했습니다. 사용승인일이 확인된 윤곽은 1,790개이고, 이와 별도로 1,809개의 건축 연도를 추정했습니다.
 - 연도 막대 옆의 표시 기준을 누르면 도로 개통 연표가 열립니다. [아람찬교](https://twinsejong.github.io/#buildings/inner-4/cam0/day/2016), [6생활권 외곽순환도로](https://twinsejong.github.io/#buildings/road-ring/cam0/day/2027), [금강횡단교량](https://twinsejong.github.io/#buildings/road-bridge/cam0/day/2033)에서 개통 전후를 같은 시점으로 비교해 보세요. 2027년은 목표, 2033년은 모의 개통 연도입니다.
 - 도로는 구간별 개통 기록에 따라 표시합니다. 개통 시기가 확인되지 않은 길과 지형은 현재 기준입니다. 과거 노선은 현재 동선을 바탕으로 재구성했습니다. 미래 계획과 사람 수, 움직이는 차량은 시뮬레이션입니다. 이 정적 앱에서는 실시간 도로 속도나 버스 위치를 조회하지 않습니다.
 
 ## 새로 둘러볼 곳
 
+- [가득초등학교](https://twinsejong.github.io/#spot/가득초등학교/cam5/day/2026)의 간판과 현관을 살펴보세요. [수왕초등학교](https://twinsejong.github.io/#spot/수왕초등학교/cam0/day/2021)에서는 2020년과 2021년을 오가며 건물 수의 변화를 볼 수 있습니다. 건물 배치와 외관에는 추정이 포함됩니다.
 - [새나루마을 1단지](https://twinsejong.github.io/#buildings/saenaru-1)와 [9단지](https://twinsejong.github.io/#buildings/saenaru-9)에서 연도 막대를 움직여 보세요. 9개 단지의 77개 주거동을 착공 전, 공사 중, 사용승인 이후로 나누었습니다. 74개 동은 대장 높이를 반영했습니다. 나머지 3개 동의 높이와 공사 진척도는 추정입니다. 3·4·10단지 외벽 색은 분양 조감도를 참고했습니다.
 - [국립세종도서관](https://twinsejong.github.io/#buildings/national-library/cam2)에서 [매화공연장](https://twinsejong.github.io/#lake/cam7), [광장 계단](https://twinsejong.github.io/#lake/cam6), [세호교](https://twinsejong.github.io/#lake/cam2)로 이어지는 수변을 살펴보세요. [세종시설관리공단](https://www.sjfmc.or.kr/sjpark/sub03_06_02.do)과 [세종시 항공사진](https://www.sejong.go.kr/bbs/R2101/view.do?nttId=72729)을 참고했습니다.
 - 산울동의 [평생교육원 이도마루](https://twinsejong.github.io/#buildings/lifelong)와 캠퍼스고, 산울초·중은 공개 지도와 교육청 제공 사진을 대조했습니다.
