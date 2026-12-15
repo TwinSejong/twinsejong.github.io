@@ -43,6 +43,7 @@
 스마트폰과 태블릿에서는 한 손가락으로 지도를 이동하세요. **두 손가락을 나란히** 좌우로 밀면 지도가 회전하고 위아래로 밀면 기울기가 바뀝니다. 두 손가락을 벌리거나 오므리면 확대·축소됩니다.
 
 - [교통수단](https://twinsejong.github.io/#travel/car/day/y2026)에서 자동차·자전거·걷기를 고르고 출발 전에 **1인칭** 또는 **3인칭**을 선택하세요. 주행 중에는 화면 버튼이나 **V**로 시점을 바꿉니다. 드래그로 주위를 살피고, 휠이나 두 손가락 간격으로 시야와 추적 거리를 조절하세요. [BRT 따라가기](https://twinsejong.github.io/#brt/B0/ride/y2026)에서는 버스가 노선을 따라 자동으로 이동합니다.
+- 자동차는 **↑**를 누르고 있으면 앞으로 가고, 놓으면 멈춥니다. **Shift** 키나 화면의 **배속** 버튼을 누를 때마다 재생 속도가 **1× → 2× → 4× → 1×** 순으로 바뀝니다. 배속을 높여도 모형의 도로별 제한속도는 그대로입니다.
 - **교통수단 → 버스 → 2층 시티투어**에서 [야경투어](https://twinsejong.github.io/#citytour/night)나 [행복투어 B](https://twinsejong.github.io/#citytour/happy-b)를 고르고 **투어 시작**을 누르세요. 주행 중에는 **따라가기**, **2층 앞자리**, **전체 경로**로 시점을 바꿀 수 있습니다. 2026년 운영사 안내와 공개 도로망으로 구성한 모의 주행으로, 실제 운행 경로와 다를 수 있습니다.
 - [미래 사업](https://twinsejong.github.io/#future/y2031)과 [교통 분석 → 미래 비교](https://twinsejong.github.io/#traffic/sim/y2031)에서는 하단 왼쪽 막대로 2026~2033년을 선택하세요. 오른쪽 시간 막대를 움직이면 시간대별 추가 통행 추정치가 바뀝니다. 교차로 조사와 유동인구는 각 자료의 조사 시점을 따릅니다.
 - [세종성프란치스코성당](https://twinsejong.github.io/#buildings/parish-francis)을 비롯한 성당 5곳과 [싱싱장터 도담점](https://twinsejong.github.io/#buildings/singsing-dodam) 등 싱싱장터 4곳, [마켓세종](https://twinsejong.github.io/#buildings/market-sejong)을 장소 찾기에서 검색해 보세요.
@@ -67,8 +68,13 @@
 
 공개 지도와 위성자료, 건축물대장, 교통 통계로 장면을 구성했습니다. 국토지리정보원 정사영상과 이 영상에서 추출한 좌표·도형은 사용하지 않습니다.
 
-첫 실행은 **정밀 · 세부 묘사 우선**입니다. **설정**에서 그래픽 품질과 시점 이동을 조절하세요. 직접 선택한 품질은 사용 중인 브라우저에 저장됩니다. **정보**에서 현재 장면과 데이터, 건축물, 출처를 확인할 수 있습니다. 활용 이력에는 같은 자료를 여러 용도로 사용한 기록과 아직 확보하지 못한 자료도 포함됩니다. 가공 지도 데이터는 **정보 → 출처 → 지도·고도 자료 이용 조건 → 가공 지도 데이터 저장**에서 내려받을 수 있습니다.
+처음 열면 스마트폰과 태블릿은 **자동**, PC는 **정밀** 모드로 시작합니다. **설정**에서 그래픽 품질과 시점 이동을 조절하세요. 직접 선택한 화질은 브라우저에 저장됩니다.
 
+3D 화면이 끊겼다가 복구되면 보던 장면을 **절전** 모드로 이어갑니다. 이전 화질을 쓰려면 **설정 → 선택한 화질로 돌아가기**를 누르세요. 3D 화면이 열리지 않으면 **평면 지도 계속 보기**를 선택할 수 있습니다.
+
+**정보**에서 현재 장면과 데이터, 건축물, 출처를 확인할 수 있습니다. 활용 이력에는 같은 자료를 여러 용도로 사용한 기록과 아직 확보하지 못한 자료도 포함됩니다. 가공 지도 데이터는 **정보 → 출처 → 지도·고도 자료 이용 조건 → 가공 지도 데이터 저장**에서 내려받을 수 있습니다.
+
+- 세종특별자치시 · [전국어린이보호구역표준데이터](https://www.data.go.kr/data/15012891/standard.do) · 2026년 9월 29일 기준 시설 132건을 90개 위치로 정리했습니다. 주변 300m에 적용한 속도 상한은 모의 주행용입니다. 실제 운전 시 현장 표지를 따르세요.
 - OpenFreeMap © OpenMapTiles © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · 가공 지도 DB [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
 - [통계청 SGIS](https://sgis.kostat.go.kr) 행정동 경계 · [vuski/admdongkor](https://github.com/vuski/admdongkor) 가공 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [건축HUB 건축물대장](https://www.hub.go.kr/portal/opn/lps/idx-lgcpt-pvsn-srvc-list.do?opnLgcptTaskSeCd=03) · [한국부동산원 동별 정보](https://www.data.go.kr/data/15106866/fileData.do) · [행정안전부 자전거길](https://www.data.go.kr/data/3038533/fileData.do)
