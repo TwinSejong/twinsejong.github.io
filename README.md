@@ -24,6 +24,8 @@ WebGL 2를 지원하는 브라우저로 `index.html`을 여세요. 화면 위 **
 
 ## 자료와 표시 기준
 
+공개 지도와 위성자료, 건축물대장, 교통 통계로 장면을 구성했습니다. 국토지리정보원 정사영상과 이 영상에서 추출한 좌표·도형은 사용하지 않습니다.
+
 앱의 **자료**에서 기준일과 출처를 검색하고 가공 지도와 활용대장을 내려받을 수 있습니다. 활용대장 97건에는 용도가 다른 같은 자료, 미사용 자료, 아직 확보하지 못한 자료도 포함됩니다.
 
 - OpenFreeMap © OpenMapTiles © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · 가공 지도 DB [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
