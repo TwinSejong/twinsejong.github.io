@@ -24,7 +24,7 @@
 
 ## 둘러보기
 
-첫 화면은 2029년 완공을 가정한 [대통령 세종집무실](https://twinsejong.github.io/#vision)입니다. 상단의 트윈 세종 로고를 누르면 이 장면으로 돌아옵니다. [세종호수공원 전경](https://twinsejong.github.io/#lake/cam3)과 [국회세종의사당](https://twinsejong.github.io/#vision/cam2)은 **장소 찾기**에서 선택할 수 있습니다.
+첫 화면은 2029년 완공을 가정한 [대통령 세종집무실](https://twinsejong.github.io/#vision)입니다. 왼쪽 위 로고를 누르면 제작자 서명이 나타납니다. 닫으면 보던 장소가 유지되고, 아래의 **첫 화면**을 누르면 대통령 세종집무실로 돌아옵니다. [세종호수공원 전경](https://twinsejong.github.io/#lake/cam3)과 [국회세종의사당](https://twinsejong.github.io/#vision/cam2)은 **장소 찾기**에서 선택할 수 있습니다.
 
 [망원 보기](https://twinsejong.github.io/#city)에서 15개 동 전체를 볼 수 있습니다. **도시 정보**에서 주제를 고른 뒤 지도 위의 아파트, 정류장, 교차로나 행정동을 눌러 보세요. 망원 보기를 다시 누르면 주제와 선택을 유지한 채 지도를 한눈에 볼 수 있습니다. 어울링과 공영주차장은 **도시 정보 → 동지역 전경**에 있습니다.
 
