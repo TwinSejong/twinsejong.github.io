@@ -24,7 +24,7 @@
 
 ## 둘러보기
 
-첫 화면은 2029년 완공을 가정한 [대통령 세종집무실](https://twinsejong.github.io/#vision)입니다. 왼쪽 위 로고를 누르면 제작자 서명이 나타납니다. 닫으면 보던 장소가 유지되고, 아래의 **첫 화면**을 누르면 대통령 세종집무실로 돌아옵니다. [세종호수공원 전경](https://twinsejong.github.io/#lake/cam3)과 [국회세종의사당](https://twinsejong.github.io/#vision/cam2)은 **장소 찾기**에서 선택할 수 있습니다.
+첫 화면은 2029년 완공을 가정한 [대통령 세종집무실](https://twinsejong.github.io/#vision)입니다. 왼쪽 위 로고나 지도 오른쪽 아래 ⓘ를 누르면 제작자 서명과 지도 출처가 나타납니다. **이용 조건**에서 자료별 라이선스를 확인할 수 있습니다. 닫으면 보던 장소가 유지되고, 아래의 **첫 화면**을 누르면 대통령 세종집무실로 돌아옵니다. [세종호수공원 전경](https://twinsejong.github.io/#lake/cam3)과 [국회세종의사당](https://twinsejong.github.io/#vision/cam2)은 **장소 찾기**에서 선택할 수 있습니다.
 
 [망원 보기](https://twinsejong.github.io/#city)에서 15개 동 전체를 볼 수 있습니다. **도시 정보**에서 주제를 고른 뒤 지도 위의 아파트, 정류장, 교차로나 행정동을 눌러 보세요. 망원 보기를 다시 누르면 주제와 선택을 유지한 채 지도를 한눈에 볼 수 있습니다. 어울링과 공영주차장은 **도시 정보 → 동지역 전경**에 있습니다.
 
@@ -35,7 +35,7 @@
 스마트폰과 태블릿에서는 한 손가락으로 지도를 이동하세요. **두 손가락을 나란히** 좌우로 밀면 지도가 회전하고 위아래로 밀면 기울기가 바뀝니다. 두 손가락을 벌리거나 오므리면 확대·축소됩니다.
 
 - [교통수단](https://twinsejong.github.io/#travel/car/day/y2026)에서 자동차·자전거·걷기를 고르고 출발 전에 **1인칭** 또는 **3인칭**을 선택하세요. 주행 중에는 화면 버튼이나 **V**로 시점을 바꿉니다. 드래그로 주위를 살피고, 휠이나 두 손가락 간격으로 시야와 추적 거리를 조절하세요. [BRT 따라가기](https://twinsejong.github.io/#brt/B0/ride/y2026)에서는 버스가 노선을 따라 자동으로 이동합니다.
-- **교통수단 → 2층 시티투어**에서 [야경투어](https://twinsejong.github.io/#citytour/night)나 [행복투어 B](https://twinsejong.github.io/#citytour/happy-b)를 고르고 **투어 시작**을 누르세요. 주행 중에는 **따라가기**, **2층 앞자리**, **전체 경로**로 시점을 바꿀 수 있습니다. 2026년 운영사 안내와 공개 도로망으로 구성한 모의 주행으로, 실제 운행 경로와 다를 수 있습니다.
+- **교통수단 → 버스 → 2층 시티투어**에서 [야경투어](https://twinsejong.github.io/#citytour/night)나 [행복투어 B](https://twinsejong.github.io/#citytour/happy-b)를 고르고 **투어 시작**을 누르세요. 주행 중에는 **따라가기**, **2층 앞자리**, **전체 경로**로 시점을 바꿀 수 있습니다. 2026년 운영사 안내와 공개 도로망으로 구성한 모의 주행으로, 실제 운행 경로와 다를 수 있습니다.
 - [미래 사업](https://twinsejong.github.io/#future/y2031)과 [교통 분석 → 미래 비교](https://twinsejong.github.io/#traffic/sim/y2031)에서는 하단 왼쪽 막대로 2026~2033년을 선택하세요. 오른쪽 시간 막대를 움직이면 시간대별 추가 통행 추정치가 바뀝니다. 교차로 조사와 유동인구는 각 자료의 조사 시점을 따릅니다.
 - [세종성프란치스코성당](https://twinsejong.github.io/#buildings/parish-francis)을 비롯한 성당 5곳과 [싱싱장터 도담점](https://twinsejong.github.io/#buildings/singsing-dodam) 등 싱싱장터 4곳, [마켓세종](https://twinsejong.github.io/#buildings/market-sejong)을 장소 찾기에서 검색해 보세요.
 - **장소 찾기 → 동네 시설**에서 학교, 행정복지센터, 마트, 경찰·소방 청사와 BRT 승강장을 검색하세요. [건축물 목록](https://twinsejong.github.io/#sources/buildings)에서 206곳의 자료와 구현 수준을 비교할 수 있습니다. 조치원읍 등 지도 밖 명소는 별도의 모형으로 소개합니다.
