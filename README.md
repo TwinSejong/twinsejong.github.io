@@ -24,7 +24,7 @@
 
 ## 둘러보기
 
-첫 화면은 [세종호수공원 전경](https://twinsejong.github.io/#lake/cam3)입니다. 상단의 트윈 세종 로고를 누르면 호수공원으로 돌아옵니다. [대통령 세종집무실](https://twinsejong.github.io/#vision/cam0)과 [국회세종의사당](https://twinsejong.github.io/#vision/cam2)은 **장소 찾기 → 미래 계획**에서 볼 수 있습니다.
+첫 화면은 2029년 입주를 가정한 [대통령 세종집무실](https://twinsejong.github.io/#vision)입니다. 상단의 트윈 세종 로고를 누르면 이 장면으로 돌아옵니다. [세종호수공원 전경](https://twinsejong.github.io/#lake/cam3)과 [국회세종의사당](https://twinsejong.github.io/#vision/cam2)은 **장소 찾기**에서 선택할 수 있습니다.
 
 [망원 보기](https://twinsejong.github.io/#city)에서 15개 동 전체를 볼 수 있습니다. **근접 보기**를 누르면 마지막으로 살펴본 장소와 시점으로 돌아갑니다. 도시 정보에서 주제를 바꿔도 카메라는 그대로입니다. 마우스 휠을 누른 채 드래그하면 시점이 바뀝니다. 화면 아래 왼쪽 막대로 연도를, 오른쪽 막대로 시간대를 조절하세요.
 
