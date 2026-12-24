@@ -43,7 +43,7 @@
 스마트폰과 태블릿에서는 한 손가락으로 지도를 이동하세요. **두 손가락을 나란히** 좌우로 밀면 지도가 회전하고 위아래로 밀면 기울기가 바뀝니다. 두 손가락을 벌리거나 오므리면 확대·축소됩니다.
 
 - [교통수단](https://twinsejong.github.io/#travel/car/day/y2026)에서 자동차·자전거·걷기를 고르고 출발 전에 **1인칭** 또는 **3인칭**을 선택하세요. 주행 중에는 화면 버튼이나 **V**로 시점을 바꿉니다. 드래그로 주위를 살피고, 휠이나 두 손가락 간격으로 시야와 추적 거리를 조절하세요. [BRT 따라가기](https://twinsejong.github.io/#brt/B0/ride/y2026)에서는 버스가 노선을 따라 자동으로 이동합니다.
-- 자동차는 **↑**를 누르고 있으면 앞으로 가고, 놓으면 멈춥니다. **Shift** 키나 화면의 **배속** 버튼을 누를 때마다 재생 속도가 **1× → 2× → 4× → 1×** 순으로 바뀝니다. 배속을 높여도 모형의 도로별 제한속도는 그대로입니다.
+- 자동차는 **↑**를 누르고 있으면 앞으로 가고, 놓으면 멈춥니다. **← →**로 회전할 방향을 고르고 **Q·E**로 차선을 바꾸세요. **Shift**를 누르는 동안 가속하고 **Space**로 제동합니다. 화면의 **배속** 버튼은 재생 속도를 바꾸며 모형의 도로별 제한속도는 그대로입니다. 제한속도 자료가 없는 도로는 도로 종류로 추정합니다.
 - **교통수단 → 버스 → 2층 시티투어**에서 [야경투어](https://twinsejong.github.io/#citytour/night)나 [행복투어 B](https://twinsejong.github.io/#citytour/happy-b)를 고르고 **투어 시작**을 누르세요. 주행 중에는 **따라가기**, **2층 앞자리**, **전체 경로**로 시점을 바꿀 수 있습니다. 2026년 운영사 안내와 공개 도로망으로 구성한 모의 주행으로, 실제 운행 경로와 다를 수 있습니다.
 - [미래 사업](https://twinsejong.github.io/#future/y2031)과 [교통 분석 → 미래 비교](https://twinsejong.github.io/#traffic/sim/y2031)에서는 하단 왼쪽 막대로 2026~2033년을 선택하세요. 오른쪽 시간 막대를 움직이면 시간대별 추가 통행 추정치가 바뀝니다. 교차로 조사와 유동인구는 각 자료의 조사 시점을 따릅니다.
 - [세종성프란치스코성당](https://twinsejong.github.io/#buildings/parish-francis)을 비롯한 성당 5곳과 [싱싱장터 도담점](https://twinsejong.github.io/#buildings/singsing-dodam) 등 싱싱장터 4곳, [마켓세종](https://twinsejong.github.io/#buildings/market-sejong)을 장소 찾기에서 검색해 보세요.
@@ -51,13 +51,15 @@
 - [해밀한빛공원 대운동장](https://twinsejong.github.io/#buildings/haemil-field)과 [해밀고 증축 예상 전경](https://twinsejong.github.io/#spot/해밀고등학교/cam0/day/2027)을 둘러보세요. 2026년 공사 모습은 예시이며 2027년부터는 완공을 가정했습니다.
 - **연도 막대**로 2007~2035년을 비교하세요. [2014년 성남중학교](https://twinsejong.github.io/#spot/어진중학교/cam5/2014)에서 2015년으로 이동하면 간판이 바뀝니다. 동지역 75개교에 현 교사의 사용승인연도를 적용했고 이 중 4개교는 이전·개명·개교 이력을 대조했습니다. 나머지 71곳과 읍·면 학교 30곳의 과거 교명과 운영일은 추가 검증이 필요합니다.
 - [수루배지하차도](https://twinsejong.github.io/#brt/B0/passage)에서 BRT 차로와 일반차로의 경계를 살펴보세요. 공개 신호 주기 21곳과 도로 형태를 바탕으로 가정한 96곳을 모의 주행에 사용합니다. 포장, 차로 폭, 보도, 경사로와 교차로의 실제 점등 시각 등은 일부 추정입니다.
-- [아파트](https://twinsejong.github.io/#homes)에서 246개 단지 2,017개 동의 층수와 세대 정보를 살펴보세요. 223개 단지 1,950개 동은 건축물대장 높이도 볼 수 있습니다. 위치를 확인하지 못한 70개 단지는 목록에서만 안내합니다.
+- [아파트](https://twinsejong.github.io/#homes)에서 단지별 층수와 세대 정보를 살펴보세요. 249개 단지 중 231개 단지 1,971개 동은 건축물대장 층수를 함께 보여 줍니다. 위치를 확인하지 못한 70개 단지는 목록에서만 안내합니다.
 - [공공데이터 활용 이력](https://twinsejong.github.io/#sources/list)에서 자료별 적용 범위와 한계를 확인할 수 있습니다. 세종시 건물 윤곽 1,807개에 건축물대장 높이를 연결했습니다. 사용승인일이 확인된 윤곽은 1,790개이고, 이와 별도로 1,809개의 건축 연도를 추정했습니다.
 - 연도 막대 옆의 표시 기준을 누르면 도로 개통 연표가 열립니다. [아람찬교](https://twinsejong.github.io/#buildings/inner-4/cam0/day/2016), [6생활권 외곽순환도로](https://twinsejong.github.io/#buildings/road-ring/cam0/day/2027), [금강횡단교량](https://twinsejong.github.io/#buildings/road-bridge/cam0/day/2033)에서 개통 전후를 같은 시점으로 비교해 보세요. 2027년은 목표, 2033년은 모의 개통 연도입니다.
 - 도로는 구간별 개통 기록에 따라 표시합니다. 개통 시기가 확인되지 않은 길과 지형은 현재 기준입니다. 과거 노선은 현재 동선을 바탕으로 재구성했습니다. 미래 계획과 사람 수, 움직이는 차량은 시뮬레이션입니다. 이 정적 앱에서는 실시간 도로 속도나 버스 위치를 조회하지 않습니다.
 
 ## 새로 둘러볼 곳
 
+- 아파트 110개 단지 891개 동의 외관과 단지 252곳의 외부공간, 학교 모형을 새로 만들었습니다. 외관과 조경에는 추정이 포함됩니다.
+- 도로에 차선 변경, 버스차로, 분리녹지, 터널과 나들목을 반영했습니다. 자동차와 사람, 나무 모형도 새로 만들었습니다.
 - [가득초등학교](https://twinsejong.github.io/#spot/가득초등학교/cam5/day/2026)의 간판과 현관을 살펴보세요. [수왕초등학교](https://twinsejong.github.io/#spot/수왕초등학교/cam0/day/2021)에서는 2020년과 2021년을 오가며 건물 수의 변화를 볼 수 있습니다. 건물 배치와 외관에는 추정이 포함됩니다.
 - [새나루마을 1단지](https://twinsejong.github.io/#buildings/saenaru-1)와 [9단지](https://twinsejong.github.io/#buildings/saenaru-9)에서 연도 막대를 움직여 보세요. 9개 단지의 77개 주거동을 착공 전, 공사 중, 사용승인 이후로 나누었습니다. 74개 동은 대장 높이를 반영했습니다. 나머지 3개 동의 높이와 공사 진척도는 추정입니다. 3·4·10단지 외벽 색은 분양 조감도를 참고했습니다.
 - [국립세종도서관](https://twinsejong.github.io/#buildings/national-library/cam2)에서 [매화공연장](https://twinsejong.github.io/#lake/cam7), [광장 계단](https://twinsejong.github.io/#lake/cam6), [세호교](https://twinsejong.github.io/#lake/cam2)로 이어지는 수변을 살펴보세요. [세종시설관리공단](https://www.sjfmc.or.kr/sjpark/sub03_06_02.do)과 [세종시 항공사진](https://www.sejong.go.kr/bbs/R2101/view.do?nttId=72729)을 참고했습니다.
